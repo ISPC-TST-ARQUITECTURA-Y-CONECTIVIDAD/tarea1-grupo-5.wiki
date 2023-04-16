@@ -1,4 +1,5 @@
 Bienvenidos al grupo 5 de Arquitectura y Conectividad de la **Tecnicatura Superior en Telecomunicaciones**.
+
 Los integrantes del equipo son
 > * Alfredo Palacios [@alfredop37](https://github.com/alfredop37)
 > * Alejandro Leyton [@leytonale](https://github.com/leytonale)
